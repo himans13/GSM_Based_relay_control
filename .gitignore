@@ -1,0 +1,16 @@
+# Build folders
+Debug/
+Release/
+build/
+
+# STM32CubeIDE files
+.settings/
+.project
+.cproject
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
